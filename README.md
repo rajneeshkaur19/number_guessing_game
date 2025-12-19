@@ -1,77 +1,96 @@
-<h1>🧮 SMART CALCULATOR (Python)</h1>
+<h1>📌 Number Guessing Game (Python)</h1>
+<h3>🎯 About the Project</h3>
 
-A simple yet smart calculator built using Python.
-It performs basic arithmetic operations and handles user inputs interactively — perfect as a beginner Python project!
+The Number Guessing Game is a simple Python project where the computer randomly selects a secret number, and the player must guess it within limited attempts.
+It includes:
+<ul>
+<li>Multiple Difficulty Levels</li>
 
-<h1>🚀 FEATURES</h1>
+<li>Level Unlock System</li>
 
-➕ Addition
+<li>Warmer/Colder Hints</li>
 
-➖ Subtraction
+<li>Scoring System</li>
 
-✖️ Multiplication
+<li>Play Again Option</li>
+</ul>
 
-➗ Division
+This project is great for beginners learning:
+<ul>
+<li>Variables</li>
 
-🔁 Continuous calculation until user exits
+<li>Conditional Statements</li>
 
-🖥️ User-friendly input system
+<li>Loops</li>
 
-<h1> 📂 PROJECT STRUCTURE</h1>
-smart_calculator/
-│
-├── smart_calculator.py   # main python file
-└── README.md             # project documentation
+<li>Random Module</li>
+</ul>
+
+<h3>🛠 Features</h3>
+<ul>
+<li>3 Difficulty Modes:</li>
+
+Easy: 1-10 (4 attempts)
+
+Medium: 1-50 (7 attempts)
+
+Hard: 1-100 (10 attempts)
+
+<li>Secret number generated randomly</li>
+
+<li>Warmer/Colder hints</li>
+
+<li>Tracks total score</li>
+
+<li>Unlock Medium after Easy, Hard after Medium</li>
+
+<li>Replay option</li>
+</ul>
+
+<h3>🚀 How to Run</h3>
+
+Install Python (if not already installed)
+
+Download or clone this repository
+
+Open terminal in project folder
+
+Run:
+
+python guessing_game.py
+
+<h3>💡 Game Rules </h3>
+<ul>
+<li>The computer chooses a random number.</li>
+
+<li>Guess one number per attempt.</li>
+
+<li>The game gives hints:</li>
+
+Too high / Too low
+
+Warmer / Colder
+
+If attempts finish → Game over
+
+Correct guess → score added and next level may unlock
+</ul>
+
+<h3>🧠 What You Learn</h3>
+<ul>
+<li>while loops</li>
+
+<li>if-elif-else conditions</li>
+
+<li>break and continue</li>
+
+<li>Using random.randint()</li>
+
+<li>User input handling</li>
+</ul>
+
+❤️ Author
+
+Rajneesh Kaur – 2nd Year B.Tech CSE Student
 
 
-<h1>🛠️ TECHNOLOGIES USED</h1>
-
-Python 3
-
-
-<h1>▶️ HOW TO RUN</h1>
-
-Install Python (if not installed)
-
-Open terminal in the folder
-
-Run the script:
-
-python smart_calculator.py
-
-<h1>✍️ SAMPLE OUTPUT </h1>
-
-Enter first number: 10
-
-Enter operator (+ - * /): *
-
-Enter second number: 6
-
-Result = 60
-
-<h1>💡 FUTURE ENHANCEMENTS</h1>
-
-You can upgrade this project by adding:
-
-Power (xⁿ)
-
-Modulus (%)
-
-Square root
-
-Error handling for invalid inputs
-
-GUI using Tkinter
-
-<h1>🤝 CONTRIBUTE</h1>
-
-Pull requests are welcome. Feel free to fork this repo, improve features, and submit PRs.
-
-
-<h1>📜 LICENSE</h1>
-
-This project is open-source and free to use.
-
-<h1> ## 👤 Author </h1>
-**Rajneesh Kaur**  
-🔗 GitHub:https://github.com/rajneeshkaur19
