@@ -44,7 +44,7 @@ while True:
                 # unlock next level if not already unlocked
                 if choice == "1" and not unlocked_levels[1]:
                     unlocked_levels[1]= True
-                elif choice == "2" and not unlocked_level[2]:
+                elif choice == "2" and not unlocked_levels[2]:
                     unlocked_levels[2] = True
                     break
             else: 
